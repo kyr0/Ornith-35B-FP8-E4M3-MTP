@@ -34,9 +34,8 @@ GPU_NO               ?= 1
 GPU_UUID             := $(shell nvidia-smi --query-gpu=gpu_uuid --format=csv,noheader,nounits -i $(GPU_NO))
 GPU_DEVICE           ?= device=$(GPU_UUID)
 
-HF_HOME              ?= /var/lib/docker/container_volumes/hf_models
 VLLM_CACHE_ROOT      ?= $(HF_HOME)/vllm_cache
-DATA_DIR             ?= /var/lib/docker/projects/sample_data
+DATA_DIR             ?= ./data
 
 PORT                 ?= 8998
 MODEL_CTR            ?= /models/$(MODEL_DIR_BASENAME)
