@@ -182,14 +182,7 @@ test:
 	curl -sS "http://127.0.0.1:$(PORT)/v1/chat/completions" \
 		-H "Authorization: Bearer $(API_KEY)" \
 		-H "Content-Type: application/json" \
-		-d '{ \
-			"model": "$(SERVED_NAME)", \
-			"messages": [ \
-				{"role": "user", "content": "Return JSON only: {\"ok\":true,\"model\":\"ornith\"}"} \
-			], \
-			"temperature": 0.2, \
-			"max_tokens": 128 \
-		}' | jq .
+		-d '{ "model": "$(SERVED_NAME)", "messages": [ {"role": "user", "content": "How many r characters are in the word 'Ornith'?"}], "temperature": 0.2, "max_tokens": 128 }'
 
 shell:
 	docker exec -it "$(CONTAINER)" bash
