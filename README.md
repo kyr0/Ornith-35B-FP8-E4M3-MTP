@@ -8,7 +8,7 @@ The same great `deepreinforce-ai/Ornith-1.0-35B` model, but:
 - FP8 model weights: `protoLabsAI/Ornith-1.0-35B-FP8` (E4M3, 35.8 GB on disk)
 - FP8 MTP weights: `Capicua25x/Ornith-1.0-35B-MXFP4-Vision-MTP` (1.6 GB on disk)
 
-<img src="https://raw.githubusercontent.com/kyr0/Ornith-35B-FP8-E4M3-MTP/main/ornith_image.png" width="100%" />
+<img src="https://raw.githubusercontent.com/kyr0/Ornith-35B-FP8-E4M3-MTP/refs/heads/main/ornith_image.png" width="100%" />
 
 ## To simply run the model
 
