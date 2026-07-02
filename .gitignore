@@ -1,0 +1,4 @@
+.hf-graft-cache/
+.venv/
+Ornith-1.0-35B-FP8-E4M3-MTP/
+.env
